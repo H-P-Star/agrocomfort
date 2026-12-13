@@ -1,0 +1,31 @@
+# Downloaded toolchains, caches and temporary environment checks
+.tools/
+.cache/
+.venv/
+node_modules/
+.firebase/
+__pycache__/
+*.pyc
+.gradle/
+**/build/
+**/bin/
+**/obj/
+playwright-report/
+test-results/
+firebase-debug.log*
+firestore-debug.log*
+ui-debug.log*
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+local.properties
+google-services.json
+service-account*.json
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+.DS_Store

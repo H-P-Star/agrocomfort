@@ -1,0 +1,31 @@
+{
+  "name": "agrocomfort-development-environment",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Development tools only; application implementation has not started.",
+  "engines": {
+    "node": ">=24.12.0 <25",
+    "npm": ">=11"
+  },
+  "scripts": {
+    "env:check": "bash scripts/with-env.sh python3 scripts/check-environment.py",
+    "env:smoke": "bash scripts/with-env.sh python3 scripts/smoke-environment.py",
+    "emulators": "bash scripts/with-env.sh firebase emulators:start --project demo-agrocomfort --config infra/firebase/firebase.json --only auth,firestore"
+  },
+  "devDependencies": {
+    "firebase-tools": "15.39.0",
+    "@playwright/test": "1.66.0",
+    "typescript": "7.0.2",
+    "vite": "8.4.2",
+    "vitest": "5.1.2",
+    "eslint": "10.17.0",
+    "prettier": "3.10.2",
+    "@firebase/rules-unit-testing": "6.0.0",
+    "firebase": "13.5.0"
+  },
+  "allowScripts": {
+    "protobufjs@7.6.6": true,
+    "re2@1.27.2": true,
+    "@firebase/util@1.15.4": true
+  }
+}
